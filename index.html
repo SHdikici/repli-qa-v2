@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>repli-qa v2 — Üretme, Seç!</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">v2</span>
+        <div>
+          <strong>repli-qa v2</strong>
+          <small>YZM301 • Ödev 9 ("Decision, not Generate")</small>
+        </div>
+      </div>
+      <span class="badge">20 Kayıt + 1 Fallback • Eval: 25/25</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Üretme, 20 doğrulanmış kayıttan seç.</h1>
+      <p class="muted">
+        2 aşamalı deterministik karar katmanı; web güvenliği, test ve yayın
+        güvenliği sorularında serbest üretim yapmadan en doğru kaydı seçer.
+      </p>
+      <div class="quick-row" id="quickRow"></div>
+      <form id="askForm" class="ask-row">
+        <input id="qInput" type="text" placeholder="Örn: Canary ve shadow rollout nasıl yapılır?" />
+        <button class="btn btn-primary" type="submit">Karar Ver</button>
+      </form>
+      <div id="resultBox" class="result-box" hidden></div>
+    </section>
+
+    <section class="card">
+      <h2>Katalog (20 Kayıt)</h2>
+      <div id="catalogList" class="catalog-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">repli-qa v2 • Şener Hamza Dikici (YZM301 Ödev 9) • Maliyet: 0 TL / token.</div>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

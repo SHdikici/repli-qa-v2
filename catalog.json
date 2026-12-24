@@ -1,0 +1,33 @@
+{
+  "domain": "Web Güvenliği ve Yazılım Testi",
+  "version": "2.0.0",
+  "fallback": {
+    "id": "fallback_safe",
+    "topic": "Kapsam Dışı / Güvenli Fallback",
+    "title": "Bu soru için doğrulanmış katalog kaydı bulunamadı",
+    "summary": "repli-qa v2 tahmin yürütmez. Web güvenliği, API koruması, kimlik doğrulama, test stratejisi, CI/CD, gözlemlenebilirlik veya rollout konularında soru sorabilirsiniz.",
+    "keywords": []
+  },
+  "items": [
+    { "id": "xss", "topic": "Web Güvenliği", "title": "XSS (Cross-Site Scripting) Önleme", "summary": "Kullanıcı girdisini innerHTML yerine textContent ile yazın ve sıkı CSP başlığı uygulayın.", "keywords": ["xss", "innerhtml", "csp", "script enjeksiyon"] },
+    { "id": "sqli", "topic": "Veritabanı Güvenliği", "title": "SQL Injection Önleme", "summary": "Daima parametreli sorgu (prepared statement) kullanın; string birleştirmeyle SQL üretmeyin.", "keywords": ["sql injection", "sqli", "prepared statement", "parametreli sorgu"] },
+    { "id": "csrf", "topic": "Oturum Güvenliği", "title": "CSRF Koruması", "summary": "Durum değiştiren isteklerde CSRF token doğrulayın ve SameSite=Lax/Strict çerez bayrağını açın.", "keywords": ["csrf", "samesite", "httponly", "cerez guvenligi"] },
+    { "id": "password", "topic": "Kimlik Doğrulama", "title": "Güvenli Parola Saklama", "summary": "Parolaları MD5/SHA1 yerine tuzlanmış Argon2id veya bcrypt ile özetleyin.", "keywords": ["parola", "bcrypt", "argon2", "hash", "sifre saklama"] },
+    { "id": "jwt", "topic": "Kimlik Doğrulama", "title": "JWT Güvenli Kullanımı", "summary": "Kısa süreli token üretin, alg=none saldırılarını reddedin ve imza doğrulamasını zorunlu kılın.", "keywords": ["jwt", "json web token", "alg none", "refresh token"] },
+    { "id": "rate_limit", "topic": "API Güvenliği", "title": "Rate Limiting (İstek Sınırlama)", "summary": "IP/kullanıcı başına kayan pencere limiti uygulayıp aşımda HTTP 429 ve Retry-After döndürün.", "keywords": ["rate limit", "429", "istek siniri", "brute force", "retry after"] },
+    { "id": "api_key", "topic": "Gizli Anahtarlar", "title": "API Anahtarı Sızıntısını Önleme", "summary": "Gizli anahtarları .env.local dosyasında tutun, .gitignore'a ekleyin ve çağrıları sunucuda yapın.", "keywords": ["api key", "env local", "gitignore", "secret", "anahtar sizinti"] },
+    { "id": "cors", "topic": "API Güvenliği", "title": "CORS Politikası", "summary": "Hassas uçlarda wildcard (*) yerine yalnızca izin verilen origin adreslerini tanımlayın.", "keywords": ["cors", "origin", "access control allow origin", "wildcard"] },
+    { "id": "https_tls", "topic": "Ağ Güvenliği", "title": "HTTPS ve HSTS Zorunluluğu", "summary": "Tüm trafiği TLS/HTTPS üzerinden şifreleyin ve HSTS başlığı ile HTTP düşürme saldırısını engelleyin.", "keywords": ["https", "tls", "hsts", "ssl", "mitm"] },
+    { "id": "upload_sec", "topic": "API Güvenliği", "title": "Dosya Yükleme Güvenliği", "summary": "MIME türü, dosya boyutu üst sınırı ve uzantı doğrulaması uygulayıp dosyayı doğrudan çalıştırmayın.", "keywords": ["dosya yukleme", "mime", "file upload", "boyut siniri", "413"] },
+    { "id": "prompt_inj", "topic": "Yapay Zekâ Güvenliği", "title": "Prompt Injection Savunması", "summary": "Dış metni sistem talimatından ayırın, JSON şeması ve deterministik alıntı doğrulaması ekleyin.", "keywords": ["prompt injection", "gizli talimat", "llm guvenlik", "json sema"] },
+    { "id": "kvkk", "topic": "Uyum & Gizlilik", "title": "KVKK ve Veri Minimizasyonu", "summary": "Yalnızca gerekli veriyi toplayın, aydınlatma metnini görünür tutun ve üçüncü taraf paylaşımını açıkça bildirin.", "keywords": ["kvkk", "kisisel veri", "aydinlatma", "veri minimizasyonu", "riza"] },
+    { "id": "unit_test", "topic": "Yazılım Testi", "title": "Birim Testi (Unit Test)", "summary": "Saf iş kurallarını dış bağımlılıktan izole ederek hızlı ve tekrarlanabilir biçimde test edin.", "keywords": ["unit test", "birim testi", "izole test", "assert"] },
+    { "id": "smoke_test", "topic": "Yazılım Testi", "title": "Duman Testi (Smoke Test)", "summary": "Yayın sonrası en kritik yolların ayakta olduğunu saniyeler içinde doğrulayın.", "keywords": ["smoke test", "duman testi", "kritik akis", "canli kontrol"] },
+    { "id": "tdd", "topic": "Yazılım Testi", "title": "TDD (Test Odaklı Geliştirme)", "summary": "Önce başarısız testi yazın (kırmızı), sonra testi geçecek en küçük kodu yazın (yeşil) ve düzenleyin.", "keywords": ["tdd", "kirmizi yesil", "test odakli", "refactor"] },
+    { "id": "parity_test", "topic": "Yazılım Testi", "title": "Diferansiyel Parite Testi", "summary": "Referans oracle çıktısı ile hedef ortam çıktısını aynı vektörlerde kıyaslayıp sapmayı eşik altında tutun.", "keywords": ["parite testi", "oracle", "diferansiyel", "1e 4", "model dogrulama"] },
+    { "id": "golden_eval", "topic": "Yapay Zekâ Testi", "title": "Golden Eval Seti", "summary": "Etiketli soru-yanıt vektörleriyle model veya kural değişikliğinin regresyon üretip üretmediğini ölçün.", "keywords": ["golden eval", "regresyon", "eval seti", "etiketli veri"] },
+    { "id": "rollback", "topic": "Yayın Güvenliği", "title": "Rollback ve Expand-Contract", "summary": "Geriye uyumlu şema değişikliği ve özellik bayraklarıyla hatalı sürümden dakikalar içinde geri dönün.", "keywords": ["rollback", "geri donus", "expand contract", "feature flag"] },
+    { "id": "canary", "topic": "Yayın Güvenliği", "title": "Shadow ve Canary Rollout", "summary": "Yeni sürümü önce gölge modda izleyin, ardından %10 canary ile kontrollü olarak tüm trafiğe açın.", "keywords": ["canary", "shadow", "progressive rollout", "asamali yayin"] },
+    { "id": "retry_503", "topic": "Dayanıklılık", "title": "Geçici 503 Hatalarında Tekrar Deneme", "summary": "Geçici yoğunluk (503) hatalarında sınırlı üstel bekleme (backoff) uygulayın ve hatayı kullanıcıya açıkça bildirin.", "keywords": ["503", "unavailable", "backoff", "retry", "tekrar deneme"] }
+  ]
+}
