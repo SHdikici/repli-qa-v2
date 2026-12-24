@@ -6,5 +6,6 @@ Konu olarak Git yerine web güvenliği, yazılım testi ve yayın güvenliğini 
 
 Projeyi Antigravity ile geliştirdim.
 
+Tanıtım videosu: https://youtube.com/shorts/j3-UnzbQua8
 Kaynak kod: https://github.com/SHdikici/repli-qa-v2
 Canlı demo: https://repli-qa-v2-ten.vercel.app
